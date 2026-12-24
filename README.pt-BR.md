@@ -25,7 +25,7 @@ A pasta `examples/` é pros exemplos de código do que eu tô estudando.
 
 ## Como eu estudo
 
-Eu assisto ou leio alguma coisa sobre o tema, escrevo as anotações com as minhas palavras e depois reviso pra corrigir o que entendi errado. Quando dá, eu ligo o tema com os meus próprios projetos, tipo o [LocTis](https://github.com/felipebsa/LocTis) e o [Nippon-System](https://github.com/felipebsa/Nippon-System).
+Eu assisto ou leio alguma coisa sobre o tema, escrevo as anotações com as minhas palavras e depois reviso pra corrigir o que entendi errado. Quando dá, eu ligo o tema com os meus próprios projetos, tipo o [Nidaris](https://github.com/felipebsa/Nidaris) e o [Nippon-System](https://github.com/felipebsa/Nippon-System).
 
 ## Referências
 

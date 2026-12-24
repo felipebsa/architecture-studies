@@ -25,7 +25,7 @@ The `examples/` folder is for code examples of what I'm studying.
 
 ## How I study
 
-I watch or read something about the topic, write the notes in my own words, and then review them to fix what I got wrong. When I can, I connect the topic to my own projects, like [LocTis](https://github.com/felipebsa/LocTis) and [Nippon-System](https://github.com/felipebsa/Nippon-System).
+I watch or read something about the topic, write the notes in my own words, and then review them to fix what I got wrong. When I can, I connect the topic to my own projects, like [Nidaris](https://github.com/felipebsa/Nidaris) and [Nippon-System](https://github.com/felipebsa/Nippon-System).
 
 ## References
 
