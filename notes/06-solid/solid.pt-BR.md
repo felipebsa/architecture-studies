@@ -20,7 +20,7 @@ Assim você não cria uma god class, que seria uma classe lotada de responsabili
 
 Não é "nunca mexer em nada" (corrigir bug é modificar, e tudo bem). É desenhar o código de um jeito que comportamentos novos entrem adicionando, e não editando um if/elif que só cresce.
 
-Exemplo no LocTis: no `core/tenant.py`, o dicionário `ENTITY_MODELS` liga cada tipo de entidade ao model dela. Pra uma entidade nova poder ter notas, é só adicionar uma linha no dicionário, e a função `get_owned_entity` continua igual.
+Exemplo no Nidaris: no `core/tenant.py`, o dicionário `ENTITY_MODELS` liga cada tipo de entidade ao model dela. Pra uma entidade nova poder ter notas, é só adicionar uma linha no dicionário, e a função `get_owned_entity` continua igual.
 
 ## Liskov Substitution Principle (LSP)
 

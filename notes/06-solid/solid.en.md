@@ -20,7 +20,7 @@ It's the open and closed principle: open for extension and closed for modificati
 
 It's not "never touch anything" (fixing a bug is modifying, and that's fine). It's designing the code so new behaviors come in by adding, not by editing an if/elif that keeps growing.
 
-Example in LocTis: in `core/tenant.py`, the `ENTITY_MODELS` dictionary maps each entity type to its model. For a new entity to have notes, you only add one line to the dictionary, and the `get_owned_entity` function stays the same.
+Example in Nidaris: in `core/tenant.py`, the `ENTITY_MODELS` dictionary maps each entity type to its model. For a new entity to have notes, you only add one line to the dictionary, and the `get_owned_entity` function stays the same.
 
 ## Liskov Substitution Principle (LSP)
 
